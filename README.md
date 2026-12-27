@@ -4,9 +4,9 @@
 
 **Enterprise multi-channel notification platform. Send to Discord, Slack, Telegram, Email, and Webhooks from a single API.**
 
-[![Build](https://img.shields.io/badge/build-passing-brightgreen?style=flat-square)]()
+[![CI](https://github.com/MahmoudAssaf47/notifyx/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/MahmoudAssaf47/notifyx/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
-[![Version](https://img.shields.io/badge/version-1.0.0-orange?style=flat-square)]()
+[![Latest Release](https://img.shields.io/github/v/release/MahmoudAssaf47/notifyx?style=flat-square&color=292929)](https://github.com/MahmoudAssaf47/notifyx/releases/latest)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.4-3178C6?style=flat-square&logo=typescript)]()
 [![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 [![Discussions](https://img.shields.io/github/discussions/MahmoudAssaf47/notifyx?style=flat-square)](https://github.com/MahmoudAssaf47/notifyx/discussions)
